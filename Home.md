@@ -10,7 +10,13 @@ This is the actual Legislation that CASA operates under.  It isn't always easy t
 Volume 3 of the Civil Aviation Safety Regulations 1988, section 101, contains the bulk of the legislation applicable to model aircraft, including drones.  CASA can create exemptions to these requirements, and provides advisory information based on the legislation.
 
 [Airspace Regulations 2007](https://www.legislation.gov.au/Details/F2019C00278):
-This provides the basis for CASA's authority over airspace. Part 2 Paragraph 5(1)c says "(CASA may, in writing, make a determination)... that a volume of airspace extending upwards from a specified altitude is a control area".  This gives CASA the ability to claim authority over all air above ground level, including indoors, including inside your own home, etc.
+This provides the basis for CASA's authority over airspace. 
+
+Do CASA Regulations apply indoors?
+
+Part 2 Paragraph 5(1)c says "(CASA may, in writing, make a determination)... that a volume of airspace extending upwards from a specified altitude is a control area".  
+
+This gives CASA authority over all air above ground level, including indoors, including the air inside your own home, etc.  
 
 ## CASA Documents
 
