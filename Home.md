@@ -7,7 +7,7 @@ These links provide information and advice for recreational race / freestyle FPV
 [CASR 101](https://www.legislation.gov.au/Details/F2020C00596/Html/Volume_3) 
 Volume 3 of the Civil Aviation Safety Regulations 1988, section 101, contains the bulk of the legislation applicable to model aircraft, including drones.  CASA can create exemptions to these requirements, and provides advisory information based on the legislation.
 
-## [CASA](https://www.casa.gov.au)
+## CASA
 
 [CASA Drone Information](https://www.casa.gov.au/drones)
 This is the official public CASA website for drone activity, providing summaries of our responsibilities in plain English, including:
@@ -19,9 +19,25 @@ This is the official public CASA website for drone activity, providing summaries
 [CASA AC101-01 V3](https://www.casa.gov.au/sites/default/files/101c01.pdf)
 This is CASA's advisory circular that summarises how RPA (remotely piloted aircraft) are classified, what the rules are, and the responsibilities of the pilots are. It's fairly complex.
 
-## [MAAA](https://www.maaa.asn.au)
-The [Model Aircraft Association of Australia](https://www.maaa.asn.au/maaa-drones/about-flying-drones)
+## MAAA
+The [Model Aircraft Association of Australia](https://www.maaa.asn.au/maaa-drones/about-flying-drones) provide insurance to members and assistance to many clubs around Australia, including many FPV racing clubs.
+
+In September 2016, MAAA successfully negotiated an [FPV exemption EX138/16](https://www.legislation.gov.au/Details/F2017L00270) for their Members flying FPV so long as it was accordance with the MAAA First Person View (FPV) Policy MOP066.  This exemption expired 31 August 2019 and has not been replaced.  
 
 ## AMAS
-The [Australian Model Aircraft Society](https://www.amas.org.au)
+The [Australian Model Aircraft Society](https://www.amas.org.au) is a national society that provides insurance for model aircraft pilot.  
+
+In 2017, AMAS successfully negotiated an [FPV exemption EX37/17](https://www.legislation.gov.au/Details/F2017L00270) for their Members flying FPV so long as it was accordance with the AMAS FPV Manual.  This exemption expired 29 February 2020 and has not been replaced.  
+
+The [current Jan 2017 Version 3 AMAS FPV guidelines](https://www.amas.org.au/hosted/org/67/docs/3341e769/AMAS_FPV_Ops_Manual%20-%20Jan%2017.pdf) require:
+- all flight below 100 feet AGL
+- drone must have visual orientation indicators
+- drone must fly within visual line of sight of pilot and observer at all times
+- both pilot and spotter must be financial AMAS members, and both must be able to pilot the drone
+- range and airworthiness check before each session
+- that a buddy-box system should be used, though disarming is quicker and safer in most situations, and is optional if the drone has an effective, tested RTH capability.
+- other sensible things like immediate landing on request of spotter, spotter to ensure safety, arming safety, lipo safe storage, video channel check before powering up
+- extensive requirements for racing events.
+
+
 
