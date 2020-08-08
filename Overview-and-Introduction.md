@@ -8,7 +8,7 @@ This site hopes to bring race/freestyle FPV drone pilots together, to work posit
 
 ## Current restrictions on FPV
 
-The simple act of flying FPV, other than at an CASA FPV-approved location (such as a club field), or indoors, is currently not permitted.
+The simple act of flying FPV, other than at an CASA FPV-approved location (such as a club field), or indoors, is currently not permitted.  **Basically, it is illegal to do so.**
 
 This absolute restriction on FPV, as opposed to LOS, applies regardless of the size of the drone, or how low you fly, or whether or not what you did was safe.  
 
