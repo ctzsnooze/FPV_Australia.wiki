@@ -26,7 +26,7 @@ A group of people could apply for a general exemption for a specific class of mo
 
 For more information, see the [Applying for Exemptions] pages https://github.com/ctzsnooze/FPV_Australia/wiki/Applying-for-Exemptions
 
-## Why has CASA been so strongly against FPV?
+## Why has CASA taken such a strong anti-FPV stance?
 
 CASA's primary responsibility is safety.  "CASA must regard as paramount the preservation of the highest level of aviation safety that is practicable in the circumstances."
 
