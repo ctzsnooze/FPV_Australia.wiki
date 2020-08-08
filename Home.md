@@ -1,6 +1,6 @@
 This wiki provides information and advice for recreational Australian race and freestyle FPV drone pilots.  It is intended to:
 - link to the [relevant legislation and policies](https://github.com/ctzsnooze/FPV_Australia/wiki/Information-resources)
-- explain the exemption proces
+- explain [the exemption process](https://github.com/ctzsnooze/FPV_Australia/wiki/Applying-for-Exemptions)
 - provide templates to assist with an exemption application
 - clarify the current restrictions
 
