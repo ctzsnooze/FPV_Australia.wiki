@@ -4,12 +4,10 @@ These links provide information and advice for recreational race / freestyle FPV
 
 ## Legislation
 
-This is the actual Legislation that CASA operates under.  It isn't always easy to read, or to find the section of relevance.  
-
 [CASR 101](https://www.legislation.gov.au/Details/F2020C00596/Html/Volume_3) 
 Volume 3 of the Civil Aviation Safety Regulations 1988, section 101, contains the bulk of the legislation applicable to model aircraft, including drones.  CASA can create exemptions to these requirements, and provides advisory information based on the legislation.
 
-## CASA
+## [CASA](https://www.casa.gov.au)
 
 [CASA Drone Information](https://www.casa.gov.au/drones)
 This is the official public CASA website for drone activity, providing summaries of our responsibilities in plain English, including:
