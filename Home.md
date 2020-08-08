@@ -22,14 +22,31 @@ This is CASA's advisory circular that summarises how RPA (remotely piloted aircr
 ## MAAA
 The [Model Aircraft Association of Australia](https://www.maaa.asn.au/maaa-drones/about-flying-drones) provide insurance to members and assistance to many clubs around Australia, including many FPV racing clubs.
 
-In September 2016, MAAA successfully negotiated an [FPV exemption EX138/16](https://www.legislation.gov.au/Details/F2017L00270) for their Members flying FPV so long as it was accordance with the MAAA First Person View (FPV) Policy MOP066.  
+In September 2016, MAAA successfully negotiated an [FPV exemption EX138/16](https://www.legislation.gov.au/Details/F2017L00270) for their Members flying FPV so long as it was accordance with the [MAAA FPV Policy MOP066](https://www.maaa.asn.au/images/pdfs/mops/MOP066-Policy-FPV-and-SGMA-Policy-.pdf).  
+
+The MAAA MOP066 policy for model aircraft under 100 feet AGL requires:
+- an observer with a buddy box radio and immediate hand-over capability
+- the observer must be able to fly the model aircraft safely LOS
+- the observer takes sole safety responsibility for the flight
+- a clear handover protocol is defined
+- the model aircraft must only be flown within the observer's visual control range, and no further
+- the observers visual control range is the range over which the observer can take over flying the model aircraft, and fly by LOS means alone, to a safe landing location
+- other sensible things like radio range check, RTH checks, checking that the video channel is clear before starting the VTx
+
+For FPV racing, requirements include:3
+- maximum altitude 100 metres
+- at least one spotter (Race Director) must watch the racers.
+- another must ensure 30m separation
+- buddy box and RTH is not allowed
+- night racing is permitted so long as the lighting provides good visibility in the cameras, the model has external lights and is flown only within the illuminated and in accord with [Night Flying Procedures MOP018](https://www.maaa.asn.au/images/pdfs/mops/MOP018-Night-Flying-Procedure.pdf). 
+
 ## AMAS
-The [Australian Model Aircraft Society](https://www.amas.org.au) is a national society that provides insurance for model aircraft pilot.  
+The [Australian Model Aircraft Society](https://www.amas.org.au) is a national society that provides information, advice and insurance for model aircraft pilots.  
 
 The [AMAS drone documents page](https://www.amas.org.au/wspDocuments.aspx) provides many useful resources related to drone registration processes, including:
 - an [example risk assessment for a CASA FPV exemption, in excel](https://www.amas.org.au/hosted/org/67/docs/cdb1582/Risk%20Assessment%20AMAS%20SA%2016-90.xlsx)
 
-In 2017, AMAS successfully negotiated an [FPV exemption EX37/17](https://www.legislation.gov.au/Details/F2017L00270) for their Members flying FPV so long as it was accordance with the AMAS FPV Manual.  This exemption expired 29 February 2020 and has not been replaced.  This exemption was not limited to club fields only.  Since it expired, individuals and clubs have to apply to CASA to gain approval to fly FPV.
+In 2017, AMAS successfully negotiated a [FPV exemption EX37/17](https://www.legislation.gov.au/Details/F2017L00270) for their Members flying FPV so long as it was accordance with the AMAS FPV Manual.  This exemption was not limited to club fields only. **It expired 29 February 2020 and has not been replaced.**   Since then, individuals and clubs must apply direct to CASA to gain approval to fly FPV.  AMAS may assist these applications if the club members are AMAS members.
 
 The [current Jan 2017 Version 3 AMAS FPV guidelines](https://www.amas.org.au/hosted/org/67/docs/3341e769/AMAS_FPV_Ops_Manual%20-%20Jan%2017.pdf) require:
 - all flight below 100 feet AGL
