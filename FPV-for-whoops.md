@@ -1,4 +1,4 @@
-It may be best to start by developing an exemption application for FPV for whoops, since they are the lowest-risk class of FPV flying imaginable.
+The first broach exemption application for FPV should likely be for whoops, since they are the lowest-risk class of FPV flying imaginable.
 
 We would note, in the risk analysis, that:
 - with very low mass, and the relatively low maximum speed, the maximum impact energy is well below that of a firmly struck cricket ball, soccer ball, frisbee or other common recreational toy.  Hence the risk of momentum based injury to person or property is so low as to be irrelevant, in a practical sense.
