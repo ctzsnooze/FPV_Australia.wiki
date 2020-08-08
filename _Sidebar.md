@@ -1,4 +1,4 @@
-[Wiki Start Page](https://github.com/ctzsnooze/FPV_Australia/wiki)
+[Wiki Home](https://github.com/ctzsnooze/FPV_Australia/wiki)
 
 [Introduction and Overview](https://github.com/ctzsnooze/FPV_Australia/wiki/Overview-and-Introduction)
 
