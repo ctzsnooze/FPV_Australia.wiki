@@ -1,4 +1,4 @@
-[Home](https://github.com/ctzsnooze/FPV_Australia/wiki)
+[Contents](https://github.com/ctzsnooze/FPV_Australia/wiki)
 
 Information:
 
