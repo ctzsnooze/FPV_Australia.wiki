@@ -1,7 +1,11 @@
-[Contents / Home Page](https://github.com/ctzsnooze/FPV_Australia/wiki)
+[Wiki Start Page](https://github.com/ctzsnooze/FPV_Australia/wiki)
 
-[FPV indoors?](https://github.com/ctzsnooze/FPV_Australia/wiki/Is-FPV-flying-allowed-indoors%3F)
+[Introduction and Overview](https://github.com/ctzsnooze/FPV_Australia/wiki/Overview-and-Introduction)
+
+[Legislation and policies](https://github.com/ctzsnooze/FPV_Australia/wiki/Information-resources)
 
 [Applying for exemptions](https://github.com/ctzsnooze/FPV_Australia/wiki/Applying-for-Exemptions)
 
-[Legislation and policies](https://github.com/ctzsnooze/FPV_Australia/wiki/Information-resources)
+[FPV indoors?](https://github.com/ctzsnooze/FPV_Australia/wiki/Is-FPV-flying-allowed-indoors%3F)
+
+
