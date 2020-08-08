@@ -2,7 +2,7 @@
 
 CASA's regulations are intended to ensure the safety of other airspace users, and other people or property.  There are significant penalties for non-compliance.  
 
-Many of us feel that their FPV restrictions are unreasonable.  LOS restrictions are much less onerous.
+Most experienced FPV pilots think that these restrictions are unreasonable.  The LOS restrictions are much less onerous.
 
 This site focuses on how race/freestyle FPV pilots could, as a group, work positively for change, given the complex legislation and difficult exemption process.
 
