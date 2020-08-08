@@ -1,4 +1,4 @@
-Recreational drone pilots in Australia face restrictions on when, where and how we can fly FPV.  
+**Recreational drone pilots in Australia face restrictions on when, where and how we can fly FPV.**  
 
 CASA's regulations are intended to ensure the safety of other airspace users, and other people or property.  There are significant penalties for non-compliance.  
 
