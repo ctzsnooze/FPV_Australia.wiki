@@ -6,6 +6,8 @@
 
 [Applying for exemptions](https://github.com/ctzsnooze/FPV_Australia/wiki/Applying-for-Exemptions)
 
-[FPV indoors?](https://github.com/ctzsnooze/FPV_Australia/wiki/Is-FPV-flying-allowed-indoors%3F)
+[Allowing FPV for whoops](https://github.com/ctzsnooze/FPV_Australia/wiki/FPV-for-whoops}
+
+[FPV indoors](https://github.com/ctzsnooze/FPV_Australia/wiki/Is-FPV-flying-allowed-indoors%3F)
 
 [Drone and Pilot Registration](https://github.com/ctzsnooze/FPV_Australia/wiki/Drone-and-Pilot-Registration)
