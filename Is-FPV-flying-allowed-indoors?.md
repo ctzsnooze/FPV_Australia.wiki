@@ -1,21 +1,22 @@
-The [Airspace Regulations 2007](https://www.legislation.gov.au/Details/F2019C00278), Part 2 Paragraph 5(1)c says "(CASA may, in writing, make a determination)... that a volume of airspace extending upwards from a specified altitude is a control area".  
+The [Airspace Regulations 2007](https://www.legislation.gov.au/Details/F2019C00278), Part 2 Paragraph 5(1)c say, "(CASA may, in writing, make a determination)... that a volume of airspace extending upwards from a specified altitude is a control area".  
 
-CASA has made those determinations, and thereby has taken authority over the entire Australian airspace above ground level. Unless exemptions exist, the Civil Aviation Safety Regulations apply to all airspace from the ground up, including indoors etc.
+CASA has made those determinations, and thereby has taken authority over the entire Australian airspace above ground level. Unless exemptions exist, the Civil Aviation Safety Regulations (CASR) apply to all airspace from the ground up, including indoors etc.
 
-FPV is allowed indoors, subject to some restrictions.  
+CASR relaxes the restrictions on flying indoors.
 
-For our purposes indoors means:
+For our purposes, CASA's definition of indoors means:
 - a building or structure where the drone can't escape **_and_** fly away" under any conditions, and 
 - where drone debris after a collision can't escape **_and_** cause injury, and 
 - where entry of people is controlled so that the usual proximity to people restrictions are not infringed.
 
-If flown in such an indoors space:
-- the drone must be flown without causing a safety hazard to other aircraft, people or property (ie comply with 101.B), but:
+In such an "indoors" space:
+- the drone must be flown without causing a safety hazard to other aircraft, people or property (ie comply with those normal 101.B requirements), but:
 - **FPV flying is allowed**
 - The populous area restrictions don't apply
-### Definition of indoors
 
 The Drone Lawyer provides [this detailed review](http://www.thedronelawyer.com.au/the-inside-word-on-flying-drones-indoors/).  
+
+### Legislative definition of indoors
 
 The [CASA Part 101 Manual of Standards 2019](https://www.legislation.gov.au/Details/F2019L00593/Controls/) defines indoors as:
 
