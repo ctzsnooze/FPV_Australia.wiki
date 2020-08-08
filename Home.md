@@ -4,6 +4,8 @@ This page provides information and advice for recreational race / freestyle FPV 
 
 ## Legislation
 
+The [Australian Airspace Regulations 2007](https://www.legislation.gov.au/Details/F2019C00278), Part 2, empower CASA to make regulations covering Australian Airspace from the ground up.
+
 [CASR 101](https://www.legislation.gov.au/Details/F2020C00596/Html/Volume_3) 
 Volume 3 of the Civil Aviation Safety Regulations 1988, section 101, contains the bulk of the legislation applicable to model aircraft, including drones.  
 
