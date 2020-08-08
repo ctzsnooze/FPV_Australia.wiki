@@ -2,7 +2,11 @@ This page provides information and advice for recreational race / freestyle FPV 
 
 ### Contents:
 
-Legislation
+- [Legislation](https://github.com/ctzsnooze/FPV_Australia/wiki#legislation)
+- [CASA](https://github.com/ctzsnooze/FPV_Australia/wiki#CASA)
+- [MAAA](https://github.com/ctzsnooze/FPV_Australia/wiki#MAAA)
+- [AMAS](https://github.com/ctzsnooze/FPV_Australia/wiki#AMAS)
+- [The Drone Lawyer](https://github.com/ctzsnooze/FPV_Australia/wiki#The Drone Lawyer)
 
 ## Legislation
 
@@ -76,3 +80,10 @@ The [current Jan 2017 Version 3 AMAS FPV guidelines](https://www.amas.org.au/hos
 - other sensible things like immediate landing on request of spotter, spotter to ensure safety, arming safety, lipo safe storage, video channel check before powering up
 - extensive requirements for racing events.
 
+## The Drone Lawyer
+
+[The Drone Lawyer site](http://www.thedronelawyer.com.au) provides the 45-page Drone Pilot's Legal Handbook, and [many useful articles clarifying the legalities affecting drone pilots](http://www.thedronelawyer.com.au/resources/), including:
+- [accreditation and registration](http://www.thedronelawyer.com.au/drone-rego-accreditation-may2020/)
+- the [30m rule and micro drones, which will be sub 250g soon](http://www.thedronelawyer.com.au/microdrone30m042020/)
+- [offences related to the upcoming 2022 registration and licensing requirements](http://www.thedronelawyer.com.au/drone-offences-nov2019/)
+- [flying drones indoors](http://www.thedronelawyer.com.au/the-inside-word-on-flying-drones-indoors/)
