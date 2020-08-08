@@ -1,5 +1,5 @@
-[Contents](https://github.com/ctzsnooze/FPV_Australia/wiki)
+[Contents / Home Page](https://github.com/ctzsnooze/FPV_Australia/wiki)
 
-Information:
+Other pages:
 
 [Authority over airspace](https://github.com/ctzsnooze/FPV_Australia/wiki/Can-CASA-regulate-all-airspace%3F)
