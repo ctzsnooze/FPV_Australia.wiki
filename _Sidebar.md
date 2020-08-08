@@ -8,4 +8,4 @@
 
 [FPV indoors?](https://github.com/ctzsnooze/FPV_Australia/wiki/Is-FPV-flying-allowed-indoors%3F)
 
-
+[Drone and Pilot Registration](https://github.com/ctzsnooze/FPV_Australia/wiki/Drone-and-Pilot-Registration)
