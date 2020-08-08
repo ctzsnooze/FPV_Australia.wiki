@@ -4,7 +4,7 @@ CASA's regulations are intended to ensure the safety of other airspace users, an
 
 Most experienced FPV pilots think that these restrictions are unreasonable.  The LOS restrictions are much less onerous.
 
-This site hopes to bring race/freestyle FPV drone pilots together, work positively with CASA for change.
+This site hopes to bring race/freestyle FPV drone pilots together, to work positively with CASA for change.
 
 ## Current restrictions on FPV
 
