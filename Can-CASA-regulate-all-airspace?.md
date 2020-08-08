@@ -17,10 +17,10 @@ If flown in such an indoors space:
 ### Definition of indoors
 
 The [CASA Part 101 Manual of Standards 2019](https://www.legislation.gov.au/Details/F2019L00593/Controls/) defines indoors as:
-`
+
 indoors operation means use of an RPA in circumstances which meet all of the following requirements:
 (a)   the RPA is flown within a building, or another structure, or a naturally occurring or man-made space underground (a containment area);
 (b)   the containment area is such that it is physically impossible for the RPA to escape and fly away during normal, abnormal or emergency operations;
 (c)   entry of people to, and exit of people from, the containment area is controlled in such a way that in flying an RPA in the containment area a remote pilot will not infringe any provision of Part 101 of CASR concerning proximity of an RPA to people within or outside the containment area;
 (d)   in the event that an RPA collides with any part of the containment area, no material from the RPA or the containment area can move or escape and cause injury to a person outside the containment area.
-`
+
