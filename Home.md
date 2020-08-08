@@ -2,7 +2,8 @@ This wiki provides information and advice for recreational Australian race and f
 - link to the [relevant legislation and policies](https://github.com/ctzsnooze/FPV_Australia/wiki/Information-resources)
 - explain [the exemption process](https://github.com/ctzsnooze/FPV_Australia/wiki/Applying-for-Exemptions)
 - provide templates to assist with an exemption application
-- clarify the current restrictions
+- clarify the current restrictions, eg
+-- flying indoors
 
 Please follow the links in the sidebar.
 
