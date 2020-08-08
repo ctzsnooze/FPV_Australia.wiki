@@ -3,9 +3,10 @@ This wiki provides information and advice for recreational Australian race and f
 - link to the [relevant legislation and policies](https://github.com/ctzsnooze/FPV_Australia/wiki/Information-resources)
 - explain [the exemption process](https://github.com/ctzsnooze/FPV_Australia/wiki/Applying-for-Exemptions)
 - provide templates to assist with an exemption application
+    - [an initial whoop FPV risk evaluation](https://github.com/ctzsnooze/FPV_Australia/wiki/FPV-for-whoops)
 - clarify the current regulations, eg
-    - flying indoors
-    - the upcoming registration requirements
+    - [flying indoors](https://github.com/ctzsnooze/FPV_Australia/wiki/Is-FPV-flying-allowed-indoors%3F)
+    - [the upcoming registration requirements](https://github.com/ctzsnooze/FPV_Australia/wiki/Drone-and-Pilot-Registration)
 
 Please follow the links in the sidebar.
 
