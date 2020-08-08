@@ -2,10 +2,10 @@ This page provides information and advice for recreational race / freestyle FPV 
 
 ### Contents:
 
-- [Legislation](https://github.com/ctzsnooze/FPV_Australia/wiki#legislation)
-- [CASA](https://github.com/ctzsnooze/FPV_Australia/wiki#CASA)
-- [MAAA](https://github.com/ctzsnooze/FPV_Australia/wiki#MAAA)
-- [AMAS](https://github.com/ctzsnooze/FPV_Australia/wiki#AMAS)
+- [The Australian Legislation](https://github.com/ctzsnooze/FPV_Australia/wiki#legislation)
+- [CASA - the Civil Aviation Safety Authority](https://github.com/ctzsnooze/FPV_Australia/wiki#CASA)
+- [MAAA - the Model Aircraft Association of Australia](https://github.com/ctzsnooze/FPV_Australia/wiki#MAAA)
+- [AMAS - the Australian Model Aircraft Society](https://github.com/ctzsnooze/FPV_Australia/wiki#AMAS)
 - [The Drone Lawyer](https://github.com/ctzsnooze/FPV_Australia/wiki#the-drone-lawyer) - [detailed resources](http://www.thedronelawyer.com.au/resources/) explaining many legal technicalities
 
 ## Legislation
