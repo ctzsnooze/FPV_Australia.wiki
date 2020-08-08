@@ -1,6 +1,8 @@
-Welcome to the FPV_Australia wiki!
-
 This page provides information and advice for recreational race / freestyle FPV drone pilots.
+
+### Contents:
+
+Legislation
 
 ## Legislation
 
