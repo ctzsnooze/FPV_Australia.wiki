@@ -1,11 +1,13 @@
 Welcome to the FPV_Australia wiki!
 
-These links provide information and advice for recreational race / freestyle FPV drone pilots.
+This page provides information and advice for recreational race / freestyle FPV drone pilots.
 
 ## Legislation
 
 [CASR 101](https://www.legislation.gov.au/Details/F2020C00596/Html/Volume_3) 
-Volume 3 of the Civil Aviation Safety Regulations 1988, section 101, contains the bulk of the legislation applicable to model aircraft, including drones.  CASA can create exemptions to these requirements, and provides advisory information based on the legislation.
+Volume 3 of the Civil Aviation Safety Regulations 1988, section 101, contains the bulk of the legislation applicable to model aircraft, including drones.  
+
+CASA can create exemptions to these requirements, and provides advisory information based on the legislation.
 
 ## CASA
 
