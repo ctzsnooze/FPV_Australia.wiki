@@ -6,7 +6,7 @@ This page provides information and advice for recreational race / freestyle FPV 
 - [CASA](https://github.com/ctzsnooze/FPV_Australia/wiki#CASA)
 - [MAAA](https://github.com/ctzsnooze/FPV_Australia/wiki#MAAA)
 - [AMAS](https://github.com/ctzsnooze/FPV_Australia/wiki#AMAS)
-- [The Drone Lawyer](https://github.com/ctzsnooze/FPV_Australia/wiki#the-drone-lawyer)
+- [The Drone Lawyer](https://github.com/ctzsnooze/FPV_Australia/wiki#the-drone-lawyer) - [detailed resources](http://www.thedronelawyer.com.au/resources/) explaining many legal technicalities
 
 ## Legislation
 
