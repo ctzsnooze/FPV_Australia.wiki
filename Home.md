@@ -17,7 +17,7 @@ Volume 3 of the Civil Aviation Safety Regulations 1988, section 101, contains th
 
 [Part 101 Manual of Standards 2019](https://www.legislation.gov.au/Details/F2019L00593/Controls/) provides the definition of indoors but is mostly about commercial RPA requirements. 
 
-CASA can create exemptions to these requirements by 'instruments'.
+CASA can create exemptions to these requirements by 'instruments'.  The legislation relating to exemptions is in [CASR Part11 - Regulatory and Administrative Procedures](https://www.legislation.gov.au/Details/F2020C00596)
 
 ## CASA
 
