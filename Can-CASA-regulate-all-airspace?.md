@@ -1,5 +1,5 @@
-In short, CASA can make regulations that apply to all airspace above ground level.
+Yes, CASA regulations can, and do apply to all airspace above ground level, including indoors, in private property, in basements, anything above ground level, unless otherwise exempted.
 
 The [Airspace Regulations 2007](https://www.legislation.gov.au/Details/F2019C00278), Part 2 Paragraph 5(1)c says "(CASA may, in writing, make a determination)... that a volume of airspace extending upwards from a specified altitude is a control area".  
 
-CASA has done so, causing control area authority to apply to all air above ground level, including indoors, including the air inside your own home, etc.  
+CASA has made those determinations, and thereby taken authority over the entire Australian airspace above ground level.
