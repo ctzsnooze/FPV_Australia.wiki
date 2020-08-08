@@ -18,29 +18,21 @@ FPV flying a 70g whoop outdoors, at knee height, FPV, on your own property, risk
 
 ## Exemptions to the anti-FPV rules
 
-CASA can approve exemptions to the legislated regulations, incuding exemptions that permit FPV.  CASA's purpose is airspace safety.  Provided that the requested exemption checks out from a safety and risk analysis, CASA should not unreasonably refuse it 
+CASA can approve exemptions permitting recreational FPV.  Currently these exemptions only apply at MAAA or AMAS Club field locations.  
 
-Currently, FPV exemptions have been granted only at specific locations, for a certain class of drone, and for a restricted group of pilots, and under certain conditions (eg compliance with a spefified set of procedures).  
+Individuals or groups can apply for exemptions to fly at your home or property, or a farm, or at a specific local park.  The advantage of doing so is that you can post a video with showing that you breached the legislation.
 
-This is how Club fields have gained permission for their members fly FPV at their fields.  Their exemptions are restricted to the specified field only, and nowhere else.
+A group of people could apply for a general exemption for a specific class of model aircraft, eg whoops, or under certain conditions.  This is where we need to be headed.
 
-## Can we apply individually or as a small group for FPV of a local field?
+For more information, see the [Applying for Exemptions] pages https://github.com/ctzsnooze/FPV_Australia/wiki/Applying-for-Exemptions
 
-Yes.  The process is complex.  In principle, getting formal approval to fly FPV someone's farm, or to fly FPV at a local park, is no different from that undertaken by a club.  
+## What chance have we got?
 
-I will provide more information on how to do this here as soon as I can.
+CASA's primary responsibility is safety.  "CASA must regard as paramount the preservation of the highest level of aviation safety that is practicable in the circumstances."
 
-## Why would we bother to get approval just to fly at a local field, or a friend's private rural property?
+Regrettably, with FPV being illegal, it is very difficult to prove safety.  Even though many of us fly hundreds of hours a year FPV very safely, admitting to that is self-incriminating.  Without a 'moratorium' of some kind, so that a non-incriminating data collection process could take place, the true safety profile of of FPV flying cannot be ascertained by anyone.  CASA will only get complaints and hear of occasional incidents, but not have a clue about the denominator, or how many hours are flown safely, to put those events into perspective.  And we won't know if the incidents come from 'sensible' pilots or first day beginners with no clue.  
 
-If you have FPV approval for a local park, or a rural farm proprty, then you can share an FPV video from there without risk of being fined - assuming you flew in full compliance with the general model aircraft safety rules as well as the additional specific conditions of the exemption.  
-
-## Can we apply for an exemption to make FPV 'legal' generally, i.e. anywhere we could otherwise fly a drone LOS?
-
-A broad, general exemption permitting FPV would only be considered for specific conditions that maintained an adequate level of airspace and personal safety.
-
-Regrettably, being illegal makes it very difficult to prove safety.  Even though many of us fly hundreds of hours a year FPV very safely, admitting to that is self-incriminating.  Without a 'moratorium' of some kind, so that a non-incriminating data collection process could take place, the true safety profile of of FPV flying cannot be ascertained by anyone.  CASA will only get complaints and hear of occasional incidents, but not have a clue about the denominator, or how many hours are flown safely, to put those events into perspective.  And we won't know if the incidents come from 'sensible' pilots or first day beginners with no clue.  
-
-From CASA's perspective, the current anti-FPV provisions must apply to all model aircraft and UAVs, including Mavics and Phantoms (which can have the camera pointed straight down and hover a long time like that), long-range flying massively beyone line of sight, including long-range fixed wing model aircraft with narrow forward angle cameras, heavy model aircraft (drones or helicopters) to 25kg, and drones that could perform autonomous flyaways or indefinite flight if the Rx or Video link is lost.
+From CASA's perspective, the current anti-FPV provisions apply to all model aircraft and UAVs, including Mavics and Phantoms (which can have the camera pointed straight down and hover a long time like that), long-range flying massively beyone line of sight, including long-range fixed wing model aircraft with narrow forward angle cameras, heavy model aircraft (drones or helicopters) to 25kg, and drones that could perform autonomous flyaways or indefinite flight if the Rx or Video link is lost.
 
 Given the massive variety of risk scenarios, some of which are obviously concerning, it's not surprising that CASA has adopted a restrictive approach.  
 
