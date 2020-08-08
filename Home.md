@@ -22,22 +22,34 @@ This is CASA's advisory circular that summarises how RPA (remotely piloted aircr
 ## MAAA
 The [Model Aircraft Association of Australia](https://www.maaa.asn.au/maaa-drones/about-flying-drones) provide insurance to members and assistance to many clubs around Australia, including many FPV racing clubs.
 
-In September 2016, MAAA successfully negotiated an [FPV exemption EX138/16](https://www.legislation.gov.au/Details/F2017L00270) for their Members flying FPV so long as it was accordance with the [MAAA FPV Policy MOP066](https://www.maaa.asn.au/images/pdfs/mops/MOP066-Policy-FPV-and-SGMA-Policy-.pdf).  
+In September 2016, MAAA successfully negotiated an [FPV exemption EX138/16](https://www.legislation.gov.au/Details/F2017L00270) for their Members flying FPV so long as it was accordance with the [MAAA FPV Policy MOP066 August 2019](https://www.maaa.asn.au/images/pdfs/mops/MOP066-Policy-FPV-and-SGMA-Policy-.pdf).  
 
-The MAAA MOP066 policy for model aircraft under 100 feet AGL requires:
-- an observer with a buddy box radio and immediate hand-over capability
-- the observer must be able to fly the model aircraft safely LOS
-- the observer takes sole safety responsibility for the flight
+The MAAA MOP066 policy for <2kg model aircraft under 100 feet AGL requires:
+- an observer who takes sole safety responsibility for the flight
+- the observer has flown the model aircraft LOS before, knows their safe visual control range with this particular model, and ensures it is not flown outside their visual control range
+- the observers visual control range is the range over which they can fly by LOS means alone to a safe landing location
+- the observer has a buddy-box radio with immediate hand-over capability
 - a clear handover protocol is defined
-- the model aircraft must only be flown within the observer's visual control range, and no further
-- the observers visual control range is the range over which the observer can take over flying the model aircraft, and fly by LOS means alone, to a safe landing location
-- other sensible things like radio range check, RTH checks, checking that the video channel is clear before starting the VTx
+- other sensible things like radio range check, pre-flight RTH confirmation, checking that the video channel is clear before starting the VTx, etc
 
-For FPV racing, requirements include:3
-- maximum altitude 100 metres
-- at least one spotter (Race Director) must watch the racers.
-- another must ensure 30m separation
-- buddy box and RTH is not allowed
+To fly FPV over 100 feet or >2kg is a bit confusing... it requires:
+- an observer
+- the pilot must be of Silver Wings standard or higher, with prior LOS experience with the model
+- the pilot assumes sole responsibility for safety of the flight
+- either the observer has with a buddy-box radio and immediate hand-over capability, or a working RTH system is active
+- to be flown within the pilot's visual control range, and no further, and 
+- the pilot must be able to immediately resume control of the model (LOS, I think it means) if there is a problem, without any action from "the other party"
+- all other requirements also apply
+
+It's not clear to why the observer role is so different.  For some reason, the observer takes sole safety responsibility for flights of smaller drones at lower altitudes, whereas the pilot takes sole safety responsibility for larger weight drones at higher altitudes.  Nor is it clear why the pilot must take over LOS, not the observer LOS, if there is a higher altitude problem or with heavier drones at any altitude.
+
+MOP066 also provides detailed requirements FPV racing, including the above but:
+- maximum altitude is 100 metres
+- at least one spotter (Race Director) to watch the racers.
+- another Race Director to ensure 30m separation from the public etc.
+- buddy box not required
+- RTH not allowed
+- additional safety regulations relating to pits,  etc.
 - night racing is permitted so long as the lighting provides good visibility in the cameras, the model has external lights and is flown only within the illuminated and in accord with [Night Flying Procedures MOP018](https://www.maaa.asn.au/images/pdfs/mops/MOP018-Night-Flying-Procedure.pdf). 
 
 ## AMAS
