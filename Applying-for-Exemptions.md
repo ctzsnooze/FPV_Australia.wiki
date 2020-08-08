@@ -22,9 +22,9 @@ Exemptions are complex legal documents that:
 
 11.160(2): CASA may grant an exemption under this Division to a person, or to a class of persons, and may specify the class by reference to membership of a specified body or any other characteristic.
 
-11.165 Applications for exemptions:
-(1)  A person may apply to CASA, in accordance with this regulation, for an exemption under this Division.
-(2)  The application must be in writing.
+11.165 Applications for exemptions:  
+(1)  A person may apply to CASA, in accordance with this regulation, for an exemption under this Division.  
+(2)  The application must be in writing.  
 (3)  The application must set out:
   (a)  the applicant’s name and address; and
   (b)  details of any relevant authorisation; and
