@@ -20,7 +20,7 @@ This is the official public CASA website for drone activity, providing summaries
 This is CASA's advisory circular that summarises how RPA (remotely piloted aircraft) are classified, what the rules are, and the responsibilities of the pilots are. It's fairly complex.
 
 ## MAAA
-The [Model Aircraft Association of Australia](https://www.maaa.asn.au/maaa-drones/about-flying-drones) provide insurance to members and assistance to many clubs around Australia, including many FPV racing clubs.
+The [Model Aircraft Association of Australia](https://www.maaa.asn.au/maaa-drones/about-flying-drones) is a strongly club-focused organisation, providing insurance to members and assistance to many clubs around Australia, including many FPV racing clubs.
 
 In September 2016, MAAA successfully negotiated an [FPV exemption EX138/16](https://www.legislation.gov.au/Details/F2017L00270) for their Members flying FPV so long as it was accordance with the [MAAA FPV Policy MOP066 August 2019](https://www.maaa.asn.au/images/pdfs/mops/MOP066-Policy-FPV-and-SGMA-Policy-.pdf).  
 
