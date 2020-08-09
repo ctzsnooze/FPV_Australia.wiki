@@ -13,7 +13,7 @@ We would note, in the risk analysis, that:
 - The noise of the drone is far less than of larger drones.
 - The risk of fire from a tiny drone is miniscule since the impact energy is insufficient to breach the lipo and the heat to surface area ratio of these tiny lipos is very low.
 
-Relative kinetic energy table:
+Relative kinetic energy table, with typical average ball speeds, and near max speed for Whoops:
 
 |      Type     | Mass(g) | Velocity(kph) | KE(kg.kph^2) |
 |:-------------:|:-------:|:-------------:|:------------:|
