@@ -13,6 +13,17 @@ We would note, in the risk analysis, that:
 - The noise of the drone is far less than of larger drones.
 - The risk of fire from a tiny drone is miniscule since the impact energy is insufficient to breach the lipo and the heat to surface area ratio of these tiny lipos is very low.
 
+Relative kinetic energy table:
+
+|      Type     | Mass(g) | Velocity(kph) | KE(kg.kph^2) |
+|:-------------:|:-------:|:-------------:|:------------:|
+| Pingpong Ball |   2.7   |       50      |      67      |
+| Frisbee       |   175   |       50      |     437.5    |
+| Cricket Ball  |   260   |       80      |     1,664    |
+| Soccer Ball   |   430   |       70      |     2,107    |
+| Whoop_Small   |    40   |       60      |      144     |
+| Whoop_Large   |   100   |       80      |      640     |
+
 The application could include videos of impacts of whoops vs various objects, comparing a whoop to a cricket ball, demonstrate sufficient visibility at night, demonstrating inability to harm people  or damage property.
 
 We may end up with a set of restrictions, perhaps something like this:
