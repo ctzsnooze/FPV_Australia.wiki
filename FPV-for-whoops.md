@@ -1,4 +1,4 @@
-The first broach exemption application for FPV should likely be for whoops, since they are the lowest-risk class of FPV flying imaginable.
+The first broad exemption application for FPV should likely be for whoops, since they are the lowest-risk class of FPV flying imaginable.
 
 ![34g AUW Whoop](https://github.com/ctzsnooze/FPV_Australia/blob/master/Resources/Whoop_34g.jpg)
 
