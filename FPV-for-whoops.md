@@ -27,20 +27,31 @@ Relative kinetic energy table, with typical average ball speeds, and near max sp
 
 The application could include videos of impacts of whoops vs various objects, comparing a whoop to a cricket ball, demonstrate sufficient visibility at night, demonstrating inability to harm people  or damage property.
 
-We may end up with a set of restrictions, perhaps something like this:
+Possible proposal:
 
-The drone itself:
+**Requested exemptions**
+- FPV allowed
+- Spotter not required (near zero risk of injury, low probability of hitting someone)
+- separation from people or property 5m for under 50g, 10m under 100g
+- flying over populous areas permitted, but not roads with traffic
+- flying within 1km of approach/departure of airport permitted
+- may be flown at night provided that the area and the drone are illuminated well enough that the pilot's FPV view is as good as daylight, and the drone can be by other people at least as well as in daylight.
+
+**The drone itself:**
 - AUW < 100g
 - FPV camera physcially fixed (no gimbal), must point forward, and must not point downward
-- prop tips must be enclosed so they cannot cause skin laceration on impact
+- prop tips must be within ducts so they cannot cause skin laceration on impact
 - autonomous flight not permitted (eg, no auto return to home, no auto manouevres)
-- automatic full motor disarm after loss of Rx for 1s or longer
-- battery voltage and Rx signal strenght indication, with alarm, in the OSD
+- automatic motor disarm after loss of Rx for 1s or longer
+- battery voltage and Rx signal strength indication, with alarm, in the OSD
 
-Flight procedures:
-- additional FPV specific pre-flight safety checks and procedures as set out in the application must be followed
-- must not fly above 100 feet AGL
-- no spotter is required (due to trivial risk of impact with other persons, and the overall low risk of such events)
-- separation from other people/proprty of 5m (not 30m) since is intrinsically far less hazardous than much larger drones even at 30m.
-- may be flown at night provided that the area and the drone are illuminated well enough that the pilot's FPV view is as good as daylight, and the drone can be by other people at least as well as in daylight.
+**Flight procedures:**
+- must not cause a safety hazard
+- should not be a nuisance (noise, proximity, distraction of other people)
+- additional FPV specific pre-session safety checks and procedures must be followed
+- must not be flown above 100 feet AGL
+- must not be flown over roads with traffic
+- battery status must be monitored and return leg planned appropriately
+- special care when flown on windy days 
+
 
