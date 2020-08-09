@@ -3,7 +3,7 @@ The first broach exemption application for FPV should likely be for whoops, sinc
 ![34g AUW Whoop](https://github.com/ctzsnooze/FPV_Australia/blob/master/Resources/Whoop_34g.jpg)
 
 We would note, in the risk analysis, that:
-- with very low mass, and the relatively low maximum speed, the maximum impact energy is well below that of a firmly struck cricket ball, soccer ball, frisbee or other common recreational toy.  See table below. Hence the risk of kinetic energy based injury to person or property is so low as to be irrelevant, in a practical sense.
+- with very low mass, and the relatively low maximum speed, the maximum impact energy is well below that of a firmly struck cricket ball, soccer ball, frisbee or other common recreational toy, especially 1S whoops with weight below 50g.  Probably need to identify that 1S are slower and less hazardous than heavier 2S.  See table below. The risk of kinetic energy based injury to person or property is so low as to be irrelevant for 1S, and very small for 2S.
 - with enclosed propellers, and the absence of sharp points generally, combined with the low speed and light weight, the risk of skin laceration or eye injury is extremely small, even with full speed impacts
 - low mass and the very low maximum altitude restriction greatly reduces the risk to other airspace users; risk of damge from impact is far less than that of a 1kg bat or 250g bird, for instance
 - maximum free-fall speed is low; risk of failure while flying over populous areas is small
@@ -52,6 +52,8 @@ Possible proposal:
 - must not be flown above 100 feet AGL
 - must not be flown over roads with traffic
 - battery status must be monitored and return leg planned appropriately
-- special care when flown on windy days 
+- special care when flown on windy days
+- keep away from people: Under 50g, >5m away, under 100g, >10m.
+etc
 
 
