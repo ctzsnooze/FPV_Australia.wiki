@@ -3,10 +3,11 @@ The first broach exemption application for FPV should likely be for whoops, sinc
 ![34g AUW Whoop](https://github.com/ctzsnooze/FPV_Australia/blob/master/Resources/Whoop_34g.jpg)
 
 We would note, in the risk analysis, that:
-- with very low mass, and the relatively low maximum speed, the maximum impact energy is well below that of a firmly struck cricket ball, soccer ball, frisbee or other common recreational toy.  Hence the risk of momentum based injury to person or property is so low as to be irrelevant, in a practical sense.
+- with very low mass, and the relatively low maximum speed, the maximum impact energy is well below that of a firmly struck cricket ball, soccer ball, frisbee or other common recreational toy.  See table below. Hence the risk of kinetic energy based injury to person or property is so low as to be irrelevant, in a practical sense.
 - with enclosed propellers, and the absence of sharp points generally, combined with the low speed and light weight, the risk of skin laceration or eye injury is extremely small, even with full speed impacts
 - low mass and the very low maximum altitude restriction greatly reduces the risk to other airspace users; risk of damge from impact is far less than that of a 1kg bat or 250g bird, for instance
-- maximum free-fall speed is low
+- maximum free-fall speed is low; risk of failure while flying over populous areas is small
+- drag:thrust is relatively low, limiting range and top speed.
 - The risk of error flying FPV is less than LOS due to lack of spatial cues when flying LOS with such a small drone
 - by not permitting autonomous flight, flyaways are unlikely
 - by having FPV specific checks and procedures, the safety of FPV greatly enhanced over not having defined procedures
