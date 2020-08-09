@@ -1,5 +1,9 @@
 The first broad exemption application for FPV should likely be for whoops, since they are the lowest-risk class of FPV flying imaginable.
 
+The [initial draft has been started](https://github.com/ctzsnooze/FPV_Australia/blob/master/whoop_exemption.txt)!
+
+What follows is my initial risk assessment and evaluation on which the exemption request will be based.
+
 ![34g AUW Whoop](https://github.com/ctzsnooze/FPV_Australia/blob/master/Resources/Whoop_34g.jpg)
 
 We would note, in the risk analysis, that:
@@ -43,7 +47,7 @@ Possible proposal:
 - prop tips must be within ducts so they cannot cause skin laceration on impact
 - autonomous flight not permitted (eg, no auto return to home, no auto manouevres)
 - automatic motor disarm after loss of Rx for 1s or longer
-- battery voltage and Rx signal strength indication, with alarm, in the OSD
+- battery voltage and Rx signal strength indication, with visual alarm in the OSD or auditory via telemetry to the Tx
 
 **Flight procedures:**
 - must not cause a safety hazard
