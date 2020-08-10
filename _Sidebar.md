@@ -4,7 +4,7 @@
 
 [Legislation and policies](https://github.com/ctzsnooze/FPV_Australia/wiki/Information-resources)
 - [FPV indoors](https://github.com/ctzsnooze/FPV_Australia/wiki/Is-FPV-flying-allowed-indoors%3F)
-- [Populous areas and 30m rules](https://github.com/ctzsnooze/FPV_Australia/wiki/Flights-near-people)
+- [Populous areas and people](https://github.com/ctzsnooze/FPV_Australia/wiki/Flights-near-people)
 - [Around Airports]()
 
 [Applying for exemptions](https://github.com/ctzsnooze/FPV_Australia/wiki/Applying-for-Exemptions)
