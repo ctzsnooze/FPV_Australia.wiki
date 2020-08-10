@@ -2,11 +2,11 @@ This is a super complex area.
 
 Both CASR 101 and the [CASA Part 101 Manual of Standards (MOPS)](https://www.legislation.gov.au/Details/F2020C00608) contain relevant legislation.
 
-CASR 101 says:
+CASR 101 101.75(4) provides the basic requirement:
 
- no drone can fly in the approach or departure lanes or above the runways (CASR 101)
+`A person must not operate an unmanned aircraft in such a manner as to create an obstruction to an aircraft taking off from, or approaching for landing at, a landing area or a runway of an aerodrome.`
 
-MOPS is more detailed.
+The [CASA Part 101 Manual of Standards (MOPS)](https://www.legislation.gov.au/Details/F2020C00608) contain the following details:
 
 **4.02 defines the no-fly zone of a controlled aerodrome** as:
 
