@@ -45,4 +45,4 @@ If a drone is being flown within the no-fly zone and a manned aircraft lands or 
 
 Micro RPA's appear excluded from these requirements, but < 250g drones are not specifically mentioned.  I'd have thought that the same regulations should apply for both.
 
-This means you can fly near or even on helipads and un-controlled aerodromes, but you must land immediately you're aware of a manned aircraft using the aerodrome or landing site, so as to not interfere with their activities.
+`NOTE: This means you can fly near or even on helipads and un-controlled aerodromes, but you must land immediately you're aware of a manned aircraft using the aerodrome or landing site, so as to not interfere with their activities.`
