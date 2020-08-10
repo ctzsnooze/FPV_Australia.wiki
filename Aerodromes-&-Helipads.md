@@ -6,7 +6,7 @@ CASR 101.75(4):
 
 `A person must not operate an unmanned aircraft in such a manner as to create an obstruction to an aircraft taking off from, or approaching for landing at, a landing area or a runway of an aerodrome.`
 
-The [CASA Part 101 Manual of Standards (MOPS)](https://www.legislation.gov.au/Details/F2020C00608) contains the details:
+[Chapter 4 of the CASA Part 101 Manual of Standards (MOPS)](https://www.legislation.gov.au/Details/F2020C00608):
 
 4.02: the **no-fly zone of a controlled aerodrome** is any airspace:
 - below 400 ft and
