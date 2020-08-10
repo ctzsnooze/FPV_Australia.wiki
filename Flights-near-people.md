@@ -1,4 +1,4 @@
-**These are the proximity regulations specific to Model Aircraft:**
+**These are the proximity Legislation for Model Aircraft:**
 
 **CASR 101.395  Keeping model aircraft away from people**   
 
