@@ -10,10 +10,10 @@ The [CASA Part 101 Manual of Standards (MOPS)](https://www.legislation.gov.au/De
 
 **4.02 defines the no-fly zone of a controlled aerodrome** as any areas and airspace that are:
 - below 400 ft and
-- within 3 NM (5.5km) of the movement area of a controlled aerodrome; or
+- within 3 NM (5.5km) of the movement area of an aerodrome; or
 - within the approach and departure paths referred to in section 4.05, whether or not they extend beyond 3 NM of the movement area.
 
-**4.05 defines the approach and departure paths around controlled aerodromes** (those with active control towers), as all of the following areas:
+**4.05 defines the approach and departure paths around aerodromes**, as all of the following areas:
 - 500m either side in the middle of the runway, ie 1km wide strip, parallel to the runway for about 2.5km , and then spreading out in a trapezoid to 3.85km wide at 7km out from the end of the runway: no flying from ground level.
 - a further 'cross-hatched area' starting 7km out, for about another 1000m to a width of 4.65km: no flying above 300 feet.
 - a grey race-track area around the runway of radius 4km from centre of runway: no flying above 150 feet.
