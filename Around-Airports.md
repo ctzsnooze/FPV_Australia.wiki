@@ -1,4 +1,4 @@
-=## For Controlled Aerodromes
+## For Controlled Aerodromes
 
 Both CASR 101 and the [CASA Part 101 Manual of Standards (MOPS)](https://www.legislation.gov.au/Details/F2020C00608) contain relevant legislation.
 
