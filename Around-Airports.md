@@ -8,9 +8,7 @@ CASR 101.75(4) provides the basic requirement:
 
 The [CASA Part 101 Manual of Standards (MOPS)](https://www.legislation.gov.au/Details/F2020C00608) contain the following details:
 
-**4.02 defines the no-fly zone of a controlled aerodrome** as:
-
-Any areas and airspace that are below 400 ft and:
+**4.02 defines the no-fly zone of a controlled aerodrome** as any areas and airspace that are below 400 ft and:
 - within 3 NM (5.5km) of the movement area of a controlled aerodrome; or
 - within the approach and departure paths referred to in section 4.05, whether or not they extend beyond 3 NM of the movement area of the controlled aerodrome.
 
