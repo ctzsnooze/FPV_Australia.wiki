@@ -40,4 +40,8 @@ However... this requirement has to apply to all model aircraft, and CASA knew th
 
 Personally I get very nervous being within 30m of a 3D Heli and I would be as nervous 30m from a 25kg drone.
 
-Since CASA is concerned about safety, we have to ask, is the 30m rule is appropriate for, say, a Whoop - or is it 'overkill'?  Common sense says, if a Whoop carries a negligible (zero?) risk of personal injury, then the 30m rule is neither reasonable nor appropriate.  However, legally, we would need to lobby CASA to make an exemption for Whoops to the 30m rule, perhaps vary the distance depending to the mass of the drone and whether or not the props are enclosed.   
+Since CASA is concerned about safety, we have to ask, is the 30m rule is appropriate for, say, a Whoop - or is it 'overkill'?  Common sense says, if a Whoop carries a negligible (zero?) risk of personal injury, then the 30m rule is neither reasonable nor appropriate.  However, currently, the 30m rule applies to whoops, whether flown FPV or not.  
+
+This is why we need to lobby CASA to make an exemption for Whoops to the 30m rule, perhaps varying the distance depending to the mass of the drone and whether or not the props are enclosed.
+
+If we fly indoors, eg in our own home, does the 30m rule apply?
