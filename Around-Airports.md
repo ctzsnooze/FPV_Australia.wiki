@@ -11,8 +11,8 @@ MOPS is more detailed.
 **4.02 defines the no-fly zone of a controlled aerodrome** as:
 
 Any areas and airspace that are below 400 ft and:
-(a) within 3 NM (5.5km) of the movement area of a controlled aerodrome; or
-(b) within the approach and departure paths referred to in section 4.05, whether or not they extend beyond 3 NM of the movement area of the controlled aerodrome.
+- within 3 NM (5.5km) of the movement area of a controlled aerodrome; or
+- within the approach and departure paths referred to in section 4.05, whether or not they extend beyond 3 NM of the movement area of the controlled aerodrome.
 
 **4.05 defines the approach and departure paths around controlled aerodromes** (those with active control towers), as all of the following areas (simplified text):
 - 500m either side in the middle of the runway, ie 1km wide strip, parallel to the runway for about 2.5km , and then spreading out in a trapezoid to 3.85km wide at 7km out from the end of the runway: no flying from ground level.
