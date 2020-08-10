@@ -39,7 +39,8 @@ The no-fly zone of a non-controlled aerodrome is the same as for a controlled ae
 
 **The no-fly zone for a Helicopter Landing Site (HLS) extends from ground level 1.4km out.** (9.02)
 
-**A drone may be flown within the no-fly zone of a non-controlled aerodrome or a HLS, but when a manned aircraft is within the no-fly zone, i.e. approaching, landing, taking off, or manoeuvring on the movement area, the drone must be safely manoeuvred out of the path of the aircraft and landed as soon as possible.** (Note to 9.03 referencing 101.75(4), and 9.04).
+**A drone may be flown within the no-fly zone of a non-controlled aerodrome or a HLS, but when a manned aircraft is within the no-fly zone, i.e. approaching, landing, taking off, or manoeuvring on the movement area, the drone must be safely manoeuvred out of the path of the aircraft and landed as soon as possible.** (see the note to 9.03 referencing 101.75(4), and 9.04).
+
 Micro RPA's appear excluded from these requirements, but < 250g drones are not specifically mentioned.  I'd have thought that the same regulations should apply for both.
 
 `NOTE: This means you can fly around and near helipads and un-controlled aerodromes, but you must land immediately you're aware of a manned aircraft using the aerodrome or landing site, so as to not interfere with their activities.`
