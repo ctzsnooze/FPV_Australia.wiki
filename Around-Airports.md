@@ -19,7 +19,7 @@ Any areas and airspace that are below 400 ft and:
 - a further 'cross-hatched area' starting 7km out, for about another 1000m to a width of 4.65km: no flying above 300 feet.
 - a grey race-track area around the runway of radius 4km from centre of runway: no flying above 150 feet.
 
-**4.03 then regulates our flights.  From the model aircraft perspective:
+**From the model aircraft perspective, 4.03 then regulates where we can fly:
 - no drone can be flown in no-fly zone, except:
 - micro drones and drones weighing less than 250g, which can be flown in the no-fly zone but not in the approach and departure paths (see below), and
 - exclusively indoors flights.
