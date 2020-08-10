@@ -1,4 +1,4 @@
-## Proximity regulations specific to Model Aircraft:
+**These are the proximity regulations specific to Model Aircraft:**
 
 **CASR 101.395  Keeping model aircraft away from people**   
 
@@ -18,25 +18,26 @@
 
 `For this Part, an area is a populous area in relation to the operation of an unmanned aircraft or rocket if the area has a sufficient density of population for some aspect of the operation, or some event that might happen during the operation (in particular, a fault in, or failure of, the aircraft or rocket) to pose an unreasonable risk to the life, safety or property of somebody who is in the area but is not connected with the operation.`
 
-**Note that for whoops it is reasonable to propose that they do not pose an unreasonable risk, as above, and therefore should be permitted over populous areas.  ie over people or property.**  
+## "Populous area" discussion
 
-In practice a safety hazard may exist in some situations, eg from distracting the person from some other task.  Even if there was no physical safety hazard to a car, or a mountain climber, flying close over them could cause distraction leading to an accident.  This should be covered by the general prohibition on flying in an unsafe manner, not by claiming contravention of the populous area clause, but in a sense they both overlap.**
+**Clearing the area**
 
+This only applies to fixed wing craft which could glide to safety if motors failed.  For drones, it's not helpful.
 
+**"populous" = not pose an unreasonable risk**
 
-For RPA's more generally (ie, not model aircraft)
-101.245  Operation near people
-(1)  Subject to subregulations (2) and (3), a person must not operate an RPA within 30 metres of a person (the second person) who is not directly associated with the operation of the RPA.
-Penalty:  10 penalty units.
-(1A)  An offence against subregulation (1) is an offence of strict liability.
-Note: For strict liability, see section 6.1 of the Criminal Code.
-(2)  Subregulation (1) does not apply if the second person is standing behind the RPA while the RPA is taking off.
-(3)  Subregulation (1) does not apply if:
-  (a)  the RPA is a very small RPA, small RPA or medium RPA; and
-  (b)  the second person has consented to the RPA operating within 30 m of him or her; and
-  (c)  the RPA is operated no closer than 15 m of him or her.
-4)  Subregulation (1) does not apply if:
-  (a)  the RPA is an airship; and
-  (b)  the airship approaches no closer to the second person than 10 m horizontally and 30 ft vertically.
-(5)  Subregulation (1) does not apply if the person holds an approval under regulation 101.029 for the purposes of this subregulation.
-Note: A defendant bears an evidential burden in relation to the matters in subregulation (2) to (5): see subsection 13.3(3) of the Criminal Code.
+Whoops likely do not "pose an unreasonable risk", under almost any circumstances, since in practical terms they can't cause injury or damage to property.  Therefore they should automatically be permitted over "populous" areas, provided that the flight doesn't otherwise breach the over-arching 'not fly unsafely' requirement is not breached.  Flying over roads, or close to people performing hazardous activities, could distract the person and contribute to an accident.  If that was to happen, or (likely) if someone made a complaint, either the 'populous area', or the general not fly unsafely legislation could be applied.
+
+The larger and heavier the drone, and whether or not the propellers are enclosed, the more likely the risk that flying over people or property could be considered 'unreasonable'.  Model aircraft can be up to 25kg in the medium category.  Flying something that heavy over houses is clearly potentially unsafe.  Whether CASA will be agreeable with exemptions for lower mass drones remains to be seen, but they should be receptive for Whoop type quads, at the very least.
+
+Although the media - and CASA itself - suggest that flying over any built-up area is automatically not allowed, it is clear that the legislation itself is more 'reasonable'.
+
+## 30 metre rule discussion
+
+This requirement is a fairly absolute and strongly entrenched requirement.  There is no 'reasonableness' test.  It's black and white; we always have to stay more than 30m away from people.
+
+However... this requirement has to apply to all model aircraft, and CASA knew that that 'model aircraft' includes drones up to 25kg - with potentially huge props!  
+
+Personally I get very nervous being within 30m of a 3D Heli and I would be as nervous 30m from a 25kg drone.
+
+Since CASA is concerned about safety, we have to ask, is the 30m rule is appropriate for, say, a Whoop - or is it 'overkill'?  Common sense says, if a Whoop carries a negligible (zero?) risk of personal injury, then the 30m rule is neither reasonable nor appropriate.  However, legally, we would need to lobby CASA to make an exemption for Whoops to the 30m rule, perhaps vary the distance depending to the mass of the drone and whether or not the props are enclosed.   
