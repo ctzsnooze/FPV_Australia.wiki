@@ -14,9 +14,7 @@
 
 `  (5)  An offence against subregulation (1) or (2) is an offence of strict liability. Note:  For strict liability, see section 6.1 of the Criminal Code.`
 
-**The populous area definition**
-
-`CASR 101.025 Meaning of populous area`
+**Here is the populous area definition** (CASR101.025, Meaning of populous area)
 
 `For this Part, an area is a populous area in relation to the operation of an unmanned aircraft or rocket if the area has a sufficient density of population for some aspect of the operation, or some event that might happen during the operation (in particular, a fault in, or failure of, the aircraft or rocket) to pose an unreasonable risk to the life, safety or property of somebody who is in the area but is not connected with the operation.`
 
