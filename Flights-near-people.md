@@ -44,4 +44,6 @@ Since CASA is concerned about safety, we have to ask, is the 30m rule is appropr
 
 This is why we need to lobby CASA to make an exemption for Whoops to the 30m rule, perhaps varying the distance depending to the mass of the drone and whether or not the props are enclosed.
 
-If we fly indoors, eg in our own home, does the 30m rule apply?
+**If we fly indoors, eg in our own home, does the 30m rule apply?**  
+
+The definition of 'indoors' includes that it cannot be accessed by people not associated with the operation; on the basis that there are no people around, the 30m rule is waived.  In contrast, if people can access your indoor flying area, it is no longer considered an indoors area, and the normal 30m rule applies.   Therefore if you fly your whoop around your own home indoors, and there are people indoors who are not part of the operation, then you are breaching the legislation (technically).  This is another strong reason why we need to lobby for some relief from the current legislation as it applies to whoops.
