@@ -2,7 +2,7 @@
 
 Both [CASR 101](https://www.legislation.gov.au/Details/F2020C00596/Html/Volume_3) and the [CASA Part 101 Manual of Standards (MOPS)](https://www.legislation.gov.au/Details/F2020C00608) contain relevant legislation.
 
-CASR 101.75(4) provides the basic requirement:
+CASR 101.75(4):
 
 `A person must not operate an unmanned aircraft in such a manner as to create an obstruction to an aircraft taking off from, or approaching for landing at, a landing area or a runway of an aerodrome.`
 
