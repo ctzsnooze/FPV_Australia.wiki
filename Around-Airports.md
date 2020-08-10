@@ -24,7 +24,7 @@ The [CASA Part 101 Manual of Standards (MOPS)](https://www.legislation.gov.au/De
 - exclusively indoors flights.
 - other complex exceptions, e.g. tethered RPAs, specific defined RPAs, flights with specific CASA approval, and for certified operators under complex rules with VLOS and ATC clearance.
 
-![approach_departure_diagram](https://github.com/ctzsnooze/FPV_Australia/blob/master/Resources/approach and departure zones.jpeg)
+![approach_departure_diagram](https://github.com/ctzsnooze/FPV_Australia/blob/master/Resources/approach_departure_zones.jpeg)
 
 NOTE: micro and <250g drones can be legally flown within the 3nm / 5.5km no-fly circle, so long as they go no higher than 150 feet, and stay out of the trapezoidal  more than 500m away from the side of the runway centreline, extending to 2km out at the wider ends of the approach and departure paths.
 
