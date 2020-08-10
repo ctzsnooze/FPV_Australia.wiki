@@ -26,7 +26,7 @@ CASR 101.75(4):
 
 ![approach_departure_diagram](https://github.com/ctzsnooze/FPV_Australia/blob/master/Resources/approach_departure_zones.jpeg)
 
-`NOTE: this means that micro and <250g drones can be legally flown within the 3nm / 5.5km no-fly circle, so long as they go no higher than 150 feet, and stay out of the trapezoidal  more than 500m away from the side of the runway centreline, extending to 2km out at the wider ends of the approach and departure paths.`
+`NOTE: this means that micro and <250g drones can be legally flown within the 3nm / 5.5km no-fly circle, up to 150 feet, so long as they stay out of the black trapezoidal area in the above diagram (and up to 300 feet at the ends of the black area).`
 
 All other drones must stay outside the approach and departure area AND outside the 3nm/5.5km circle.
 
