@@ -6,6 +6,8 @@ CASR 101.75(4):
 
 `A person must not operate an unmanned aircraft in such a manner as to create an obstruction to an aircraft taking off from, or approaching for landing at, a landing area or a runway of an aerodrome.`
 
+[CASA EX96/17 October 17](https://www.legislation.gov.au/Details/F2017L01370) Set out some changes to the wording of these requirements.
+
 [Chapter 4 of the CASA Part 101 Manual of Standards (MOPS)](https://www.legislation.gov.au/Details/F2020C00608):
 
 4.02: the **no-fly zone of a controlled aerodrome** is any airspace:
@@ -39,6 +41,6 @@ The no-fly zone of a non-controlled aerodrome is the same as for a controlled ae
 
 **The no-fly zone for a Helicopter Landing Site (HLS) extends from ground level 1.4km out.** (9.02)
 
-**A drone may be flown within the no-fly zone of a non-controlled aerodrome or a HLS, but when a manned aircraft is within the no-fly zone, i.e. approaching, landing, taking off, or manoeuvring on the movement area, the drone must be safely manoeuvred out of the path of the aircraft and landed as soon as possible.** (see the note to 9.03 referencing 101.75(4), and 9.04).
+**A drone may be flown within the no-fly zone of a non-controlled aerodrome or a HLS, but when the pilot becomes aware that manned aircraft is within the no-fly zone, i.e. approaching, landing, taking off, or manoeuvring on the movement area, they must either not take off, or if in the air, the drone must be safely manoeuvred out of the path of the aircraft and landed as soon as possible.** (see the note to 9.03 referencing 101.75(4), and 9.04).
 
 Micro RPA's appear excluded from these requirements, but < 250g drones are not specifically mentioned.  I'd have thought that the same regulations should apply for both.
